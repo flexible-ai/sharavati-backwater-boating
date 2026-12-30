@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sharavati Backwater Boating — Honnavar, Uttara Kannada</title>
+  <meta name="description" content="Backwater boat rides on the Sharavati river at Honnavar, Uttara Kannada, Karnataka. Mangrove channels, coconut islands, estuary views and sunset rides.">
+  <meta name="theme-color" content="#f6f2e7">
+  <meta property="og:title" content="Sharavati Backwater Boating — Honnavar">
+  <meta property="og:description" content="Slow boat rides through mangrove channels, coconut islands and the wide Sharavati estuary.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/lagoon-boats.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230b7a75'/%3E%3Cpath d='M12 36h40l-6 9H18z' fill='%23fff'/%3E%3Cpath d='M20 24q12-7 24 0z' fill='%23f6a55c'/%3E%3Cpath d='M23 24v12M41 24v12' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+
+  <!-- Set the theme before first paint so there is no flash -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.remove('no-js');
+      root.classList.add('js');
+      var saved = null;
+      try { saved = localStorage.getItem('sbb-theme'); } catch (e) {}
+      var theme = saved || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/lagoon-boats.jpg" imagesrcset="assets/img/lagoon-boats-sm.jpg 900w, assets/img/lagoon-boats.jpg 1920w" imagesizes="100vw">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="loader__boat" viewBox="0 0 120 70" width="120" height="70">
+        <path d="M26 18 Q60 4 94 18Z" fill="#f6a55c"/>
+        <path d="M34 18V44M60 16V44M86 18V44" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M6 42H114L101 60Q99 64 94 64H26Q21 64 19 60Z" fill="currentColor"/>
+        <path d="M11 48H109" stroke="#f6a55c" stroke-width="3"/>
+      </svg>
+      <svg class="loader__wave" viewBox="0 0 400 24" preserveAspectRatio="none" width="400" height="24">
+        <path d="M0 12 Q25 0 50 12 T100 12 T150 12 T200 12 T250 12 T300 12 T350 12 T400 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <p class="loader__word" lang="kn">ಶರಾವತಿ</p>
+      <p class="loader__count"><span data-loader-count>0</span>%</p>
+    </div>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">View</span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" data-header>
+    <a class="logo" href="#top" aria-label="Sharavati Backwater Boating — home">
+      <svg class="logo__mark" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M20 23q12-8 24 0z" style="fill:var(--accent-2)"/>
+        <path d="M23 23v11M41 23v11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M13 34h38l-5 8H18z" fill="currentColor"/>
+        <path class="logo__wave" d="M12 49q5-4 10 0t10 0 10 0 10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="logo__text">
+        <strong>Sharavati</strong>
+        <small>Backwater Boating</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#river">The River</a>
+      <a href="#rides">Rides</a>
+      <a href="#journey">Journey</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#plan">Plan</a>
+      <a href="#find">Find us</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch between light and dark theme" title="Toggle theme">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <mask id="moon-mask">
+            <rect width="24" height="24" fill="#fff"/>
+            <circle class="theme-toggle__cut" cx="30" cy="2" r="8" fill="#000"/>
+          </mask>
+          <circle class="theme-toggle__orb" cx="12" cy="12" r="5" fill="currentColor" mask="url(#moon-mask)"/>
+          <g class="theme-toggle__rays" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
+          </g>
+        </svg>
+      </button>
+      <a class="btn btn--solid header__cta" href="#book" data-magnetic><span>Book a ride</span></a>
+      <button class="burger" type="button" data-burger aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu (outside header so it can cover the screen) -->
+  <div class="menu" id="menu" data-menu aria-hidden="true">
+    <nav class="menu__nav" aria-label="Mobile">
+      <a href="#river" style="--i:0"><small>01</small>The River</a>
+      <a href="#rides" style="--i:1"><small>02</small>Rides</a>
+      <a href="#journey" style="--i:2"><small>03</small>Journey</a>
+      <a href="#gallery" style="--i:3"><small>04</small>Gallery</a>
+      <a href="#plan" style="--i:4"><small>05</small>Plan</a>
+      <a href="#find" style="--i:5"><small>06</small>Find us</a>
+    </nav>
+    <div class="menu__foot">
+      <a class="btn btn--solid" href="#book"><span>Book a ride</span></a>
+      <a class="menu__phone" data-contact="phone" href="#book">Call us</a>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" data-hero>
+      <div class="hero__media" data-hero-media>
+        <img src="assets/img/lagoon-boats.jpg"
+             srcset="assets/img/lagoon-boats-sm.jpg 900w, assets/img/lagoon-boats.jpg 1920w" sizes="100vw"
+             alt="Colourful canopy boats on a palm-lined backwater lagoon near Honnavar" fetchpriority="high">
+      </div>
+      <div class="hero__shade"></div>
+      <canvas class="hero__ripples" data-ripples aria-hidden="true"></canvas>
+      <p class="hero__kn" lang="kn" aria-hidden="true" data-hero-kn>ಶರಾವತಿ</p>
+
+      <div class="hero__content" data-hero-content>
+        <p class="eyebrow hero__eyebrow"><span class="dot"></span>Honnavar · Uttara Kannada · Karnataka</p>
+        <h1 class="hero__title" data-split>Drift where the <em>river</em> meets the <em>sea.</em></h1>
+        <div class="hero__row">
+          <p class="hero__lead">Slow boat rides on the Sharavati backwaters — through mangrove channels, past coconut islands and out to the wide estuary where the river slips into the Arabian Sea.</p>
+          <div class="hero__cta">
+            <a class="btn btn--solid btn--lg" href="#book" data-magnetic><span>Book a ride</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#rides" data-magnetic><span>See the rides</span></a>
+          </div>
+        </div>
+        <ul class="hero__chips">
+          <li><strong>14.28° N</strong> 74.44° E</li>
+          <li><strong>Mangroves</strong> · Islands · Estuary</li>
+          <li><strong>Sunrise</strong> to sunset</li>
+        </ul>
+      </div>
+
+      <a class="hero__scroll" href="#river" aria-label="Scroll to explore">
+        <svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
+          <defs><path id="scroll-circle" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+          <text class="hero__scroll-text"><textPath href="#scroll-circle">SCROLL · DRIFT · EXPLORE · SCROLL · DRIFT · EXPLORE · </textPath></text>
+        </svg>
+        <span class="hero__scroll-arrow">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+
+      <div class="waves" aria-hidden="true">
+        <svg class="waves__layer waves__layer--3" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 20 480 20 720 60S1200 100 1440 60S1920 20 2160 60S2640 100 2880 60V120H0Z"/></svg>
+        <svg class="waves__layer waves__layer--2" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 20 480 20 720 60S1200 100 1440 60S1920 20 2160 60S2640 100 2880 60V120H0Z"/></svg>
+        <svg class="waves__layer waves__layer--1" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 20 480 20 720 60S1200 100 1440 60S1920 20 2160 60S2640 100 2880 60V120H0Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Mangrove channels</span><i></i><span>Coconut islands</span><i></i><span>Sunset rides</span><i></i><span>Estuary views</span><i></i><span>Birdlife</span><i></i><span>Family boats</span><i></i>
+        <span>Mangrove channels</span><i></i><span>Coconut islands</span><i></i><span>Sunset rides</span><i></i><span>Estuary views</span><i></i><span>Birdlife</span><i></i><span>Family boats</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ THE RIVER ============ -->
+    <section class="river section" id="river">
+      <div class="river__text">
+        <p class="eyebrow" data-reveal><span class="dot"></span>The river</p>
+        <p class="statement" data-scrub>The Sharavati rises in the Western Ghats, leaps off Jog Falls, and slows to a wide, quiet backwater at Honnavar before it slips into the Arabian Sea. That last, gentle stretch is ours to show you — by boat, at the river's own pace.</p>
+        <div class="river__copy" data-reveal>
+          <p>Out here the water is calm, the banks are lined with coconut palms and mangroves, and the only traffic is fishing canoes and kingfishers. Step aboard, sit back, and let a local boatman take you through channels you would never find on your own.</p>
+          <a class="link-arrow" href="#rides">Choose your ride
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="collage" aria-hidden="false">
+        <figure class="collage__a" data-reveal="clip">
+          <img data-parallax="0.10" loading="lazy" decoding="async" src="assets/img/palms-tall.jpg" srcset="assets/img/palms-tall-sm.jpg 600w, assets/img/palms-tall.jpg 1000w" sizes="(min-width:900px) 28vw, 62vw" alt="Coconut palms leaning over calm green backwater with moored boats">
+        </figure>
+        <figure class="collage__b" data-reveal="clip" style="--i:2">
+          <img data-parallax="0.16" loading="lazy" decoding="async" src="assets/img/red-boat.jpg" srcset="assets/img/red-boat-sm.jpg 900w, assets/img/red-boat.jpg 1600w" sizes="(min-width:900px) 24vw, 55vw" alt="A red boat gliding past a hillside of coconut palms">
+        </figure>
+        <figure class="collage__c" data-reveal="clip" style="--i:4">
+          <img data-parallax="0.07" loading="lazy" decoding="async" src="assets/img/lily-water.jpg" srcset="assets/img/lily-water-sm.jpg 900w, assets/img/lily-water.jpg 1600w" sizes="(min-width:900px) 16vw, 40vw" alt="Floating water plants and mangrove reflections">
+        </figure>
+        <div class="collage__badge" data-float>
+          <svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
+            <defs><path id="badge-circle" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs>
+            <text><textPath href="#badge-circle">WHERE THE RIVER MEETS THE SEA · HONNAVAR · </textPath></text>
+          </svg>
+          <span lang="kn">ಶ</span>
+        </div>
+      </div>
+
+      <ul class="stats">
+        <li data-reveal style="--i:0"><strong><span data-count="128">128</span><small>km</small></strong><span>the Sharavati's run from the Ghats to the sea</span></li>
+        <li data-reveal style="--i:1"><strong><span data-count="253">253</span><small>m</small></strong><span>drop of Jog Falls, upstream on this same river</span></li>
+        <li data-reveal style="--i:2"><strong><span data-count="4">4</span></strong><span>signature rides, from a quick cruise to a private charter</span></li>
+        <li data-reveal style="--i:3"><strong><span data-count="1">1</span></strong><span>quiet estuary where fresh water meets the Arabian Sea</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ RIDES ============ -->
+    <section class="rides section" id="rides">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal><span class="dot"></span>The rides</p>
+        <h2 class="title" data-split>Four ways to meet <em>the water</em></h2>
+        <p class="section-head__note" data-reveal>Every ride is on request — tell us your group and date and we will share the price and the best slot for the tide.</p>
+      </header>
+
+      <div class="rides__grid">
+        <article class="ride" data-tilt data-reveal style="--i:0">
+          <div class="ride__media"><img loading="lazy" decoding="async" src="assets/img/lagoon-wide.jpg" srcset="assets/img/lagoon-wide-sm.jpg 900w, assets/img/lagoon-wide.jpg 1600w" sizes="(min-width:1200px) 25vw, (min-width:640px) 50vw, 100vw" alt="Boats on a palm-fringed lagoon"></div>
+          <div class="ride__glare"></div>
+          <div class="ride__body">
+            <span class="ride__no">01</span>
+            <h3>Backwater Cruise</h3>
+            <p>The classic. An easy loop along the palm-lined banks and open backwater — the best first look at the Sharavati.</p>
+            <ul class="ride__meta"><li>About 45 min</li><li>All ages</li></ul>
+            <a class="btn btn--light" href="#book" data-ride="Backwater Cruise"><span>Enquire price</span></a>
+          </div>
+        </article>
+
+        <article class="ride" data-tilt data-reveal style="--i:1">
+          <div class="ride__media"><img loading="lazy" decoding="async" src="assets/img/mangrove-channel.jpg" srcset="assets/img/mangrove-channel-sm.jpg 900w, assets/img/mangrove-channel.jpg 1600w" sizes="(min-width:1200px) 25vw, (min-width:640px) 50vw, 100vw" alt="A narrow green channel between mangrove trees with a boat in the distance"></div>
+          <div class="ride__glare"></div>
+          <div class="ride__body">
+            <span class="ride__no">02</span>
+            <h3>Mangrove Trail</h3>
+            <p>Slip into narrow green channels under a mangrove canopy, where the water turns still and the birds come close.</p>
+            <ul class="ride__meta"><li>About 60 min</li><li>Nature lovers</li></ul>
+            <a class="btn btn--light" href="#book" data-ride="Mangrove Trail"><span>Enquire price</span></a>
+          </div>
+        </article>
+
+        <article class="ride" data-tilt data-reveal style="--i:2">
+          <div class="ride__media"><img loading="lazy" decoding="async" src="assets/img/bridge-dusk.jpg" srcset="assets/img/bridge-dusk-sm.jpg 900w, assets/img/bridge-dusk.jpg 1600w" sizes="(min-width:1200px) 25vw, (min-width:640px) 50vw, 100vw" alt="A small boat on the Sharavati at dusk beneath a suspension bridge"></div>
+          <div class="ride__glare"></div>
+          <div class="ride__body">
+            <span class="ride__no">03</span>
+            <h3>Sunset Ride</h3>
+            <p>Push off in the golden hour and watch the river turn copper, then violet, as the day ends over the water.</p>
+            <ul class="ride__meta"><li>About 60 min</li><li>Couples · Photographers</li></ul>
+            <a class="btn btn--light" href="#book" data-ride="Sunset Ride"><span>Enquire price</span></a>
+          </div>
+        </article>
+
+        <article class="ride" data-tilt data-reveal style="--i:3">
+          <div class="ride__media"><img loading="lazy" decoding="async" src="assets/img/boats-palms.jpg" srcset="assets/img/boats-palms-sm.jpg 900w, assets/img/boats-palms.jpg 1600w" sizes="(min-width:1200px) 25vw, (min-width:640px) 50vw, 100vw" alt="Bright canopy boats moored beneath tall coconut palms"></div>
+          <div class="ride__glare"></div>
+          <div class="ride__body">
+            <span class="ride__no">04</span>
+            <h3>Private Charter</h3>
+            <p>A boat to yourselves and a route to match — for families, friends, celebrations or an unhurried day of photography.</p>
+            <ul class="ride__meta"><li>Flexible</li><li>Groups · Families</li></ul>
+            <a class="btn btn--light" href="#book" data-ride="Private Charter"><span>Enquire price</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY (pinned horizontal scroll) ============ -->
+    <section class="journey" id="journey" data-journey>
+      <div class="journey__pin">
+        <header class="journey__head">
+          <div>
+            <p class="eyebrow"><span class="dot"></span>The journey</p>
+            <h2 class="title title--sm">Follow the river, <em>stop by stop</em></h2>
+          </div>
+          <p class="journey__count" aria-hidden="true"><span data-journey-index>01</span><i></i><span>05</span></p>
+        </header>
+
+        <div class="journey__viewport">
+          <div class="journey__track" data-journey-track>
+            <article class="stop">
+              <figure class="stop__media"><img loading="lazy" decoding="async" src="assets/img/palms-shore.jpg" srcset="assets/img/palms-shore-sm.jpg 900w, assets/img/palms-shore.jpg 1600w" sizes="(min-width:900px) 36vw, 80vw" alt="Boats tied up beneath leaning palms at the water's edge"></figure>
+              <div class="stop__text">
+                <span class="stop__no">01</span>
+                <h3>The Jetty</h3>
+                <p>Step off the bank and onto the boat. Find a seat under the canopy, feel the hull rock once, and the shore begins to slide away.</p>
+              </div>
+            </article>
+            <article class="stop">
+              <figure class="stop__media"><img loading="lazy" decoding="async" src="assets/img/red-boat.jpg" srcset="assets/img/red-boat-sm.jpg 900w, assets/img/red-boat.jpg 1600w" sizes="(min-width:900px) 36vw, 80vw" alt="A red boat passing a hillside covered in coconut palms"></figure>
+              <div class="stop__text">
+                <span class="stop__no">02</span>
+                <h3>Coconut Shores</h3>
+                <p>Whole hillsides of palms lean toward the water. Fishing canoes drift by, and village life carries on along the banks.</p>
+              </div>
+            </article>
+            <article class="stop">
+              <figure class="stop__media"><img loading="lazy" decoding="async" src="assets/img/boat-mangroves.jpg" srcset="assets/img/boat-mangroves-sm.jpg 900w, assets/img/boat-mangroves.jpg 1600w" sizes="(min-width:900px) 36vw, 80vw" alt="A boat entering a gap between mangrove thickets"></figure>
+              <div class="stop__text">
+                <span class="stop__no">03</span>
+                <h3>Mangrove Channels</h3>
+                <p>The river narrows and the engine softens. Arching roots, green light, and herons standing perfectly still.</p>
+              </div>
+            </article>
+            <article class="stop">
+              <figure class="stop__media"><img loading="lazy" decoding="async" src="assets/img/river-islands.jpg" srcset="assets/img/river-islands-sm.jpg 900w, assets/img/river-islands.jpg 1600w" sizes="(min-width:900px) 36vw, 80vw" alt="Small green islands on a broad stretch of river"></figure>
+              <div class="stop__text">
+                <span class="stop__no">04</span>
+                <h3>River Islands</h3>
+                <p>Green islets sit mid-stream like anchored boats. We weave between them while the hills of the Ghats hang in the haze behind.</p>
+              </div>
+            </article>
+            <article class="stop">
+              <figure class="stop__media"><img loading="lazy" decoding="async" src="assets/img/river-evening.jpg" srcset="assets/img/river-evening-sm.jpg 900w, assets/img/river-evening.jpg 1600w" sizes="(min-width:900px) 36vw, 80vw" alt="The broad Sharavati near Honnavar under evening clouds"></figure>
+              <div class="stop__text">
+                <span class="stop__no">05</span>
+                <h3>The Estuary</h3>
+                <p>The banks pull apart and the sky opens. Ahead, the Sharavati widens to meet the Arabian Sea — the finale of every ride.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="journey__river" data-journey-river aria-hidden="true">
+          <svg data-journey-svg>
+            <path class="journey__path journey__path--bg" data-journey-path />
+            <path class="journey__path journey__path--done" data-journey-done />
+            <g data-journey-dots></g>
+          </svg>
+          <div class="journey__boat" data-journey-boat>
+            <svg viewBox="0 0 120 70" width="72" height="42">
+              <path d="M26 18 Q60 4 94 18Z" style="fill:var(--accent-2)"/>
+              <path d="M34 18V44M60 16V44M86 18V44" style="stroke:var(--text)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M6 42H114L101 60Q99 64 94 64H26Q21 64 19 60Z" style="fill:var(--accent)"/>
+              <path d="M11 48H109" style="stroke:var(--accent-2)" stroke-width="3"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ A DAY ON THE RIVER ============ -->
+    <section class="day section" id="day">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal><span class="dot"></span>A day on the river</p>
+        <h2 class="title" data-split>Pick your <em>light</em></h2>
+      </header>
+
+      <div class="day__grid">
+        <div class="scene" data-scene data-time="sunrise" data-reveal="clip" role="img" aria-label="Illustration of the river changing through the day">
+          <div class="scene__sky scene__sky--sunrise"></div>
+          <div class="scene__sky scene__sky--midday"></div>
+          <div class="scene__sky scene__sky--golden"></div>
+          <div class="scene__sky scene__sky--dusk"></div>
+          <div class="scene__stars"></div>
+          <div class="scene__moon"></div>
+          <div class="scene__sun"></div>
+          <svg class="scene__birds" viewBox="0 0 200 60" aria-hidden="true">
+            <path d="M10 30q8-10 16 0q8-10 16 0" /><path d="M60 14q6-8 12 0q6-8 12 0" /><path d="M96 36q5-7 10 0q5-7 10 0" />
+          </svg>
+          <svg class="scene__hills" viewBox="0 0 800 220" preserveAspectRatio="none" aria-hidden="true">
+            <path class="scene__hill-far" d="M0 220V130Q80 70 170 110T330 90T470 60T640 100T800 80V220Z"/>
+            <path class="scene__hill-near" d="M0 220V170Q60 140 130 160T270 150T400 172T560 150T700 166T800 150V220Z"/>
+            <g class="scene__palms">
+              <path d="M96 168q2-30-4-52M92 116q-14-10-26-2M92 116q-4-16-18-18M92 116q10-14 24-10M92 116q14-4 22 8M92 116q0-14 8-22"/>
+              <path d="M150 166q-2-24 4-40M154 126q-12-8-22 0M154 126q-2-14-14-16M154 126q8-12 20-8M154 126q12-2 18 8"/>
+              <path d="M620 158q2-32-4-56M616 102q-14-10-26-2M616 102q-4-16-18-18M616 102q10-14 24-10M616 102q14-4 22 8M616 102q0-14 8-22"/>
+              <path d="M676 166q-2-22 3-36M679 130q-11-7-20 0M679 130q-2-12-13-14M679 130q8-11 18-7M679 130q11-2 16 7"/>
+            </g>
+          </svg>
+          <div class="scene__water">
+            <div class="scene__sky scene__sky--sunrise"></div>
+            <div class="scene__sky scene__sky--midday"></div>
+            <div class="scene__sky scene__sky--golden"></div>
+            <div class="scene__sky scene__sky--dusk"></div>
+            <div class="scene__glints"></div>
+            <div class="scene__reflection"></div>
+          </div>
+          <div class="scene__boat">
+            <svg viewBox="0 0 120 70" width="96" height="56" aria-hidden="true">
+              <path d="M26 18 Q60 4 94 18Z"/><path d="M34 18V44M60 16V44M86 18V44" fill="none" stroke-width="2.5"/>
+              <path d="M6 42H114L101 60Q99 64 94 64H26Q21 64 19 60Z"/>
+            </svg>
+          </div>
+          <p class="scene__label"><span data-scene-time>6:30 – 8:30 am</span></p>
+        </div>
+
+        <div class="times" role="tablist" aria-label="Time of day">
+          <button class="time is-active" type="button" role="tab" aria-selected="true" data-time="sunrise" data-label="6:30 – 8:30 am">
+            <span class="time__bar"><i></i></span>
+            <span class="time__head"><small>Early morning</small><strong>Sunrise calm</strong></span>
+            <span class="time__body"><span>Mist on the water and birds at their busiest. The coolest, quietest slot — ideal for birdwatching and soft-light photographs.</span></span>
+          </button>
+          <button class="time" type="button" role="tab" aria-selected="false" data-time="midday" data-label="10 am – 3 pm">
+            <span class="time__bar"><i></i></span>
+            <span class="time__head"><small>Daytime</small><strong>Bright &amp; green</strong></span>
+            <span class="time__body"><span>Deep blues and vivid greens. The mangrove channels are shaded and cool, so this is the time for the Mangrove Trail.</span></span>
+          </button>
+          <button class="time" type="button" role="tab" aria-selected="false" data-time="golden" data-label="4:30 – 6:30 pm">
+            <span class="time__bar"><i></i></span>
+            <span class="time__head"><small>Evening</small><strong>Golden hour</strong></span>
+            <span class="time__body"><span>The whole river turns copper. Our most requested slot — let us know early if you want the Sunset Ride.</span></span>
+          </button>
+          <button class="time" type="button" role="tab" aria-selected="false" data-time="dusk" data-label="After sunset">
+            <span class="time__bar"><i></i></span>
+            <span class="time__head"><small>Last light</small><strong>Blue dusk</strong></span>
+            <span class="time__body"><span>Lamps come on along the shore as the boat turns for the jetty. A short, still glide home under the first stars.</span></span>
+          </button>
+          <p class="times__note">Timings are typical and shift with season, tide and weather.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery section" id="gallery">
+      <header class="section-head section-head--row">
+        <div>
+          <p class="eyebrow" data-reveal><span class="dot"></span>Gallery</p>
+          <h2 class="title" data-split>Scenes from <em>the backwaters</em></h2>
+        </div>
+        <div class="filters" data-filters data-reveal role="group" aria-label="Filter photos">
+          <button type="button" class="is-active" data-filter="all">All</button>
+          <button type="button" data-filter="boats">Boats</button>
+          <button type="button" data-filter="mangroves">Mangroves</button>
+          <button type="button" data-filter="river">River</button>
+        </div>
+      </header>
+
+      <div class="gallery__grid" data-gallery>
+        <figure class="g g--wide" data-cat="boats" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/boats-palms-sm.jpg" data-full="assets/img/boats-palms.jpg" alt="Canopy boats moored beneath coconut palms"></button>
+          <figcaption>Canopy boats under the palms</figcaption>
+        </figure>
+        <figure class="g g--tall" data-cat="mangroves" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/mangrove-channel-tall-sm.jpg" data-full="assets/img/mangrove-channel-tall.jpg" alt="A boat far down a narrow mangrove channel"></button>
+          <figcaption>Into the mangrove channel</figcaption>
+        </figure>
+        <figure class="g" data-cat="river" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/river-islands-sm.jpg" data-full="assets/img/river-islands.jpg" alt="Green islets on the wide river"></button>
+          <figcaption>Islands mid-stream</figcaption>
+        </figure>
+        <figure class="g" data-cat="boats river" data-credit="Ashwin Kumar · CC BY-SA 2.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/boat-shore-sm.jpg" data-full="assets/img/boat-shore.jpg" alt="A wooden canoe resting on the red-earth bank of the Sharavati"></button>
+          <figcaption>A canoe on the Sharavati's bank</figcaption>
+        </figure>
+        <figure class="g g--tall" data-cat="boats" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/palms-tall-sm.jpg" data-full="assets/img/palms-tall.jpg" alt="Tall palms leaning over green water"></button>
+          <figcaption>Palms leaning over the water</figcaption>
+        </figure>
+        <figure class="g" data-cat="mangroves" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/mangrove-roots-sm.jpg" data-full="assets/img/mangrove-roots.jpg" alt="Tangled arching mangrove roots"></button>
+          <figcaption>Mangrove roots at low water</figcaption>
+        </figure>
+        <figure class="g g--wide" data-cat="river" data-credit="Ashwin Kumar · CC BY-SA 2.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/bridge-dusk-sm.jpg" data-full="assets/img/bridge-dusk.jpg" alt="A boat on the Sharavati at dusk under a suspension bridge"></button>
+          <figcaption>Dusk on the Sharavati</figcaption>
+        </figure>
+        <figure class="g" data-cat="boats" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/red-boat-sm.jpg" data-full="assets/img/red-boat.jpg" alt="A red boat beside a coconut-covered hill"></button>
+          <figcaption>Along the coconut shore</figcaption>
+        </figure>
+        <figure class="g g--tall" data-cat="mangroves" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/boardwalk-tall-sm.jpg" data-full="assets/img/boardwalk-tall.jpg" alt="A wooden boardwalk through tall mangrove forest"></button>
+          <figcaption>Sharavathi Kandla mangrove boardwalk</figcaption>
+        </figure>
+        <figure class="g" data-cat="river" data-credit="Deepika.chaudhary · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/river-clouds-sm.jpg" data-full="assets/img/river-clouds.jpg" alt="Small boats on the broad river under monsoon clouds"></button>
+          <figcaption>Monsoon sky over Honnavar</figcaption>
+        </figure>
+        <figure class="g" data-cat="boats mangroves" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/boat-mangroves-sm.jpg" data-full="assets/img/boat-mangroves.jpg" alt="A boat passing between mangrove thickets"></button>
+          <figcaption>Between the mangroves</figcaption>
+        </figure>
+        <figure class="g g--tall" data-cat="river mangroves" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/reflections-tall-sm.jpg" data-full="assets/img/reflections-tall.jpg" alt="Mangroves mirrored in still water with floating leaves"></button>
+          <figcaption>Still-water reflections</figcaption>
+        </figure>
+        <figure class="g g--wide" data-cat="river" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/estuary-calm-sm.jpg" data-full="assets/img/estuary-calm.jpg" alt="A wide, glassy stretch of estuary"></button>
+          <figcaption>The estuary, glass-calm</figcaption>
+        </figure>
+        <figure class="g" data-cat="boats" data-credit="Sourabh.biswas003 · CC BY-SA 4.0">
+          <button type="button"><img loading="lazy" decoding="async" src="assets/img/palms-shore-sm.jpg" data-full="assets/img/palms-shore.jpg" alt="Boats tied beneath leaning palms"></button>
+          <figcaption>Moored for the afternoon</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ NEARBY ============ -->
+    <section class="nearby section" id="nearby">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal><span class="dot"></span>Make a day of it</p>
+        <h2 class="title" data-split>Around <em>Honnavar</em></h2>
+      </header>
+      <div class="nearby__grid">
+        <article class="place" data-reveal style="--i:0">
+          <figure><img data-parallax="0.08" loading="lazy" decoding="async" src="assets/img/boardwalk.jpg" srcset="assets/img/boardwalk-sm.jpg 900w, assets/img/boardwalk.jpg 1600w" sizes="(min-width:900px) 33vw, 100vw" alt="Curving wooden boardwalk through mangrove roots"></figure>
+          <div class="place__body">
+            <span class="pill">Minutes away</span>
+            <h3>Mangrove Boardwalk</h3>
+            <p>The Sharavathi Kandla boardwalk at Kasarkod winds through a living mangrove forest — the same world you see from the boat, on foot.</p>
+          </div>
+        </article>
+        <article class="place" data-reveal style="--i:1">
+          <figure><img data-parallax="0.08" loading="lazy" decoding="async" src="assets/img/apsarakonda-beach.jpg" srcset="assets/img/apsarakonda-beach-sm.jpg 900w, assets/img/apsarakonda-beach.jpg 1600w" sizes="(min-width:900px) 33vw, 100vw" alt="Apsarakonda beach seen from the hilltop park"></figure>
+          <div class="place__body">
+            <span class="pill">Short drive</span>
+            <h3>Apsarakonda</h3>
+            <p>A small waterfall with a hilltop park above it and a long, quiet beach below. Come for the view over the Arabian Sea.</p>
+          </div>
+        </article>
+        <article class="place" data-reveal style="--i:2">
+          <figure><img data-parallax="0.08" loading="lazy" decoding="async" src="assets/img/valley.jpg" srcset="assets/img/valley-sm.jpg 900w, assets/img/valley.jpg 1600w" sizes="(min-width:900px) 33vw, 100vw" alt="The Sharavati valley winding between forested hills near Gerusoppa"></figure>
+          <div class="place__body">
+            <span class="pill">Day trip upstream</span>
+            <h3>Sharavati Valley &amp; Jog Falls</h3>
+            <p>Follow the river inland through the forested valley at Gerusoppa to Jog Falls, where the Sharavati drops 253 metres.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PLAN ============ -->
+    <section class="plan section" id="plan">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal><span class="dot"></span>Plan your visit</p>
+        <h2 class="title" data-split>Good to know <em>before you board</em></h2>
+      </header>
+      <div class="plan__grid">
+        <article class="tile" data-reveal style="--i:0">
+          <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="8" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M11 37l4-4M33 15l4-4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <h3>Best season</h3>
+          <p>October to March brings clear skies and calm water. In the monsoon the river is at its greenest, and rides depend on the day's weather.</p>
+        </article>
+        <article class="tile" data-reveal style="--i:1">
+          <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="24" r="8" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M11.300 11.300l7 7M29.700 29.700l7 7M36.700 11.300l-7 7M18.300 29.700l-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <h3>Safety first</h3>
+          <p>Life jackets for every rider and boatmen who have known this river all their lives. Children and non-swimmers are welcome.</p>
+        </article>
+        <article class="tile" data-reveal style="--i:2">
+          <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect x="6" y="14" width="36" height="26" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="27" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M17 14l3-6h8l3 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+          <h3>What to bring</h3>
+          <p>A hat, sunscreen, drinking water and a camera. Light cotton clothes work best; a dry bag keeps your phone happy.</p>
+        </article>
+        <article class="tile" data-reveal style="--i:3">
+          <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 13v12l8 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Timings</h3>
+          <p>Rides run through the day, from early morning until sunset. Message us and we will suggest a slot that suits the tide and the light.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ BOOK ============ -->
+    <section class="book" id="book">
+      <div class="book__bg" aria-hidden="true">
+        <img data-parallax="0.12" loading="lazy" decoding="async" src="assets/img/river-evening.jpg" srcset="assets/img/river-evening-sm.jpg 900w, assets/img/river-evening.jpg 1600w" sizes="100vw" alt="">
+      </div>
+      <div class="book__grid">
+        <div class="book__info">
+          <p class="eyebrow eyebrow--light" data-reveal><span class="dot"></span>Book a ride</p>
+          <h2 class="title" data-split>Tell us when. <em>We'll bring the boat.</em></h2>
+          <p class="book__lead" data-reveal>Fill in the form and it opens WhatsApp with your enquiry ready to send. We reply with the price, the best slot and directions to the jetty.</p>
+          <ul class="contact" data-reveal>
+            <li>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <div><small>Call</small><a data-contact="phone" href="#book">+91 00000 00000</a></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.6 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9.5c0 3 2.5 5.500 5.500 5.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <div><small>WhatsApp</small><a data-contact="whatsapp" href="#book" target="_blank" rel="noopener">Chat with us</a></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <div><small>Email</small><a data-contact="email" href="#book">hello@example.com</a></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.500" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <div><small>Jetty</small><span data-contact="address">Sharavati riverside, Honnavar, Uttara Kannada, Karnataka 581334</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" data-form data-reveal novalidate>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="e.g. Ananya" required>
+          </div>
+          <div class="field">
+            <label for="f-ride">Ride</label>
+            <select id="f-ride" name="ride" required>
+              <option>Backwater Cruise</option>
+              <option>Mangrove Trail</option>
+              <option>Sunset Ride</option>
+              <option>Private Charter</option>
+              <option>Not sure — suggest one</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-date">Date</label>
+            <input id="f-date" name="date" type="date" required>
+          </div>
+          <div class="field">
+            <label for="f-time">Preferred time</label>
+            <select id="f-time" name="time">
+              <option>Morning</option>
+              <option>Midday</option>
+              <option>Sunset</option>
+              <option>Flexible</option>
+            </select>
+          </div>
+          <div class="field field--guests">
+            <label for="f-guests">Guests</label>
+            <div class="stepper">
+              <button type="button" data-step="-1" aria-label="Fewer guests">−</button>
+              <input id="f-guests" name="guests" type="number" inputmode="numeric" min="1" max="60" value="2" required>
+              <button type="button" data-step="1" aria-label="More guests">+</button>
+            </div>
+          </div>
+          <div class="field field--full">
+            <label for="f-note">Anything we should know? <small>(optional)</small></label>
+            <textarea id="f-note" name="note" rows="3" placeholder="Children, elders, a celebration, a photo shoot…"></textarea>
+          </div>
+          <button class="btn btn--wa field--full" type="submit" data-magnetic>
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.600 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Send enquiry on WhatsApp</span>
+          </button>
+          <p class="form__hint field--full" data-form-hint role="status" aria-live="polite">No payment now — this only starts a chat.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FIND US ============ -->
+    <section class="find section" id="find">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal><span class="dot"></span>Find us</p>
+        <h2 class="title" data-split>On the coast road, <em>by the river</em></h2>
+      </header>
+      <div class="find__grid">
+        <div class="map" data-reveal="clip">
+          <iframe title="Map of Honnavar, Karnataka" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-map src="about:blank" allowfullscreen></iframe>
+        </div>
+        <ul class="routes">
+          <li data-reveal style="--i:0">
+            <span class="routes__icon"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 17h14M6 17l1.500-7h9L18 17M8 10V6h8v4M8 20v-3M16 20v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><h3>By road</h3><p>Honnavar sits on NH 66, the coastal highway between Goa and Mangaluru. Buses and taxis run from Kumta, Murdeshwar and Bhatkal.</p></div>
+          </li>
+          <li data-reveal style="--i:1">
+            <span class="routes__icon"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="6" y="3" width="12" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 11h12M9 21l2-4M15 21l-2-4M9.500 14h.01M14.500 14h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <div><h3>By train</h3><p>Honnavar station is on the Konkan Railway, which crosses the Sharavati here on one of the line's longest bridges.</p></div>
+          </li>
+          <li data-reveal style="--i:2">
+            <span class="routes__icon"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 14l18-7-5 14-4-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+            <div><h3>By air</h3><p>The nearest airports are Hubballi, Mangaluru and Goa — each roughly a four-hour drive away.</p></div>
+          </li>
+          <li data-reveal style="--i:3">
+            <a class="btn btn--solid" data-contact="directions" href="https://www.google.com/maps/search/?api=1&query=Honnavar%2C+Karnataka" target="_blank" rel="noopener" data-magnetic><span>Open in Google Maps</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq section" id="faq">
+      <header class="section-head">
+        <p class="eyebrow" data-reveal><span class="dot"></span>Questions</p>
+        <h2 class="title" data-split>Before you <em>ask</em></h2>
+      </header>
+      <div class="faq__list" data-faq>
+        <div class="qa" data-reveal>
+          <button type="button" aria-expanded="false"><span>Do I need to book in advance?</span><i></i></button>
+          <div class="qa__a"><div><p>Walk-ins are welcome when a boat is free, but a quick WhatsApp message the day before guarantees your slot — especially for sunset rides, weekends and holidays.</p></div></div>
+        </div>
+        <div class="qa" data-reveal>
+          <button type="button" aria-expanded="false"><span>Is it safe for children, elders and non-swimmers?</span><i></i></button>
+          <div class="qa__a"><div><p>Yes. The backwaters are calm, the boats are stable and covered, and every rider wears a life jacket. Tell us if anyone needs help boarding.</p></div></div>
+        </div>
+        <div class="qa" data-reveal>
+          <button type="button" aria-expanded="false"><span>How many people fit in one boat?</span><i></i></button>
+          <div class="qa__a"><div><p>It depends on the boat. Share your group size in the enquiry and we will arrange the right boat — or more than one for large groups.</p></div></div>
+        </div>
+        <div class="qa" data-reveal>
+          <button type="button" aria-expanded="false"><span>Do rides run during the monsoon?</span><i></i></button>
+          <div class="qa__a"><div><p>Rides depend on the day's weather and river conditions from June to September. Message us on the morning of your visit and we will tell you honestly whether it is a good day to go out.</p></div></div>
+        </div>
+        <div class="qa" data-reveal>
+          <button type="button" aria-expanded="false"><span>What is the best time of day?</span><i></i></button>
+          <div class="qa__a"><div><p>Early morning for birds and stillness, late afternoon for the golden light. Midday is best spent in the shaded mangrove channels.</p></div></div>
+        </div>
+        <div class="qa" data-reveal>
+          <button type="button" aria-expanded="false"><span>How do I pay?</span><i></i></button>
+          <div class="qa__a"><div><p>You pay at the jetty, before or after the ride. We will confirm the price and accepted payment methods when you enquire.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="waves waves--footer" aria-hidden="true">
+      <svg class="waves__layer waves__layer--3" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 20 480 20 720 60S1200 100 1440 60S1920 20 2160 60S2640 100 2880 60V120H0Z"/></svg>
+      <svg class="waves__layer waves__layer--2" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 20 480 20 720 60S1200 100 1440 60S1920 20 2160 60S2640 100 2880 60V120H0Z"/></svg>
+      <svg class="waves__layer waves__layer--1" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 20 480 20 720 60S1200 100 1440 60S1920 20 2160 60S2640 100 2880 60V120H0Z"/></svg>
+    </div>
+    <div class="footer__inner">
+      <p class="footer__big" aria-hidden="true"><span>Sharavati</span><span lang="kn">ಶರಾವತಿ</span></p>
+      <div class="footer__cols">
+        <div>
+          <h4>Sharavati Backwater Boating</h4>
+          <p data-contact="address">Sharavati riverside, Honnavar, Uttara Kannada, Karnataka 581334</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#rides">Rides</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Reach us</h4>
+          <ul>
+            <li><a data-contact="phone" href="#book">+91 00000 00000</a></li>
+            <li><a data-contact="whatsapp" href="#book" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a data-contact="email" href="#book">hello@example.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <a class="footer__top" href="#top" data-magnetic aria-label="Back to top">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <details class="credits">
+        <summary>Photo credits</summary>
+        <p>Photographs are from Wikimedia Commons, used under Creative Commons licences. They have been resized and cropped for this site.</p>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_33.jpg" target="_blank" rel="noopener">Palm lagoon with boats</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_35.jpg" target="_blank" rel="noopener">Lagoon and palms</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_37.jpg" target="_blank" rel="noopener">Boats under the palms</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_16.jpg" target="_blank" rel="noopener">Leaning palms on the shore</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_20.jpg" target="_blank" rel="noopener">Red boat by the coconut hill</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_06.jpg" target="_blank" rel="noopener">Mangrove channel</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_07.jpg" target="_blank" rel="noopener">Mangrove channel (portrait)</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_13.jpg" target="_blank" rel="noopener">Palms over the water</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_03.jpg" target="_blank" rel="noopener">River islands</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar,_Kasarkoda,_Karnataka_581342_01.jpg" target="_blank" rel="noopener">Calm estuary</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar,_Kasarkoda,_Karnataka_581342_04.jpg" target="_blank" rel="noopener">Mangrove boardwalk</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar,_Kasarkoda,_Karnataka_581342_09.jpg" target="_blank" rel="noopener">Boardwalk (portrait)</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar,_Kasarkoda,_Karnataka_581342_06.jpg" target="_blank" rel="noopener">Mangrove roots</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_27.jpg" target="_blank" rel="noopener">Reflections</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:A_boat_and_a_bridge_near_river_Sharavathi_Karnataka_India.jpg" target="_blank" rel="noopener">Boat and bridge at dusk</a> — Ashwin Kumar, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:River_Sharavathi_Karnataka_India_2.jpg" target="_blank" rel="noopener">Boat on the shore</a> — Ashwin Kumar, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Sharavati_Valley,_Gerusoppa.jpg" target="_blank" rel="noopener">Sharavati valley, Gerusoppa</a> — Chetph, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_24.jpg" target="_blank" rel="noopener">Boat between mangroves</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_30.jpg" target="_blank" rel="noopener">Water plants</a> — Sourabh.biswas003, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Nature_and_Me.jpg" target="_blank" rel="noopener">River in evening light</a> — Deepika.chaudhary, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:A_Treat_of_Nature_to_Eyes.jpg" target="_blank" rel="noopener">River under clouds</a> — Deepika.chaudhary, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Apsarkonda_Beach.jpg" target="_blank" rel="noopener">Apsarakonda beach</a> — Akasmita, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        </ul>
+      </details>
+      <p class="footer__legal">© <span data-year>2026</span> Sharavati Backwater Boating, Honnavar. All rides subject to weather and river conditions.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a class="fab" data-fab data-contact="whatsapp" href="#book" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.600 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox__close" type="button" data-lb-close aria-label="Close">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-lb-prev aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox__stage">
+      <img data-lb-img alt="">
+      <figcaption><strong data-lb-caption></strong><span data-lb-credit></span><em data-lb-count></em></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-lb-next aria-label="Next photo">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
