@@ -25,16 +25,16 @@
 
 [data-theme='light'] {
   color-scheme: light;
-  --bg: #f6f2e7;
-  --bg-2: #ece5d3;
-  --surface: #fffdf7;
+  --bg: #f3f8f7;
+  --bg-2: #e2eeec;
+  --surface: #ffffff;
   --text: #0d2b2e;
   --muted: #4a6667;
   --line: rgba(13, 43, 46, 0.14);
   --accent: #0b7a75;
   --accent-2: #d9652a;
   --accent-ink: #ffffff;
-  --glass: rgba(246, 242, 231, 0.78);
+  --glass: rgba(243, 248, 247, 0.78);
   --shadow: 0 24px 60px -24px rgba(13, 43, 46, 0.35);
 }
 

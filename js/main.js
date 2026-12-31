@@ -57,10 +57,10 @@ const CONFIG = {
   const themeMeta = $('meta[name="theme-color"]');
   const applyTheme = (theme) => {
     root.setAttribute('data-theme', theme);
-    if (themeMeta) themeMeta.content = theme === 'dark' ? '#061417' : '#f6f2e7';
+    if (themeMeta) themeMeta.content = theme === 'dark' ? '#061417' : '#f3f8f7';
     try { localStorage.setItem('sbb-theme', theme); } catch (e) { /* private mode */ }
   };
-  if (themeMeta) themeMeta.content = root.dataset.theme === 'dark' ? '#061417' : '#f6f2e7';
+  if (themeMeta) themeMeta.content = root.dataset.theme === 'dark' ? '#061417' : '#f3f8f7';
 
   const themeBtn = $('[data-theme-toggle]');
   if (themeBtn) {
