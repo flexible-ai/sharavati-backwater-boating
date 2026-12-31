@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js" data-theme="dark">
+<html lang="en" class="no-js" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Sharavati Backwater Boating — Honnavar, Uttara Kannada</title>
   <meta name="description" content="Backwater boat rides on the Sharavati river at Honnavar, Uttara Kannada, Karnataka. Mangrove channels, coconut islands, estuary views and sunset rides.">
-  <meta name="theme-color" content="#061417">
+  <meta name="theme-color" content="#f6f2e7">
   <meta property="og:title" content="Sharavati Backwater Boating — Honnavar">
   <meta property="og:description" content="Slow boat rides through mangrove channels, coconut islands and the wide Sharavati estuary.">
   <meta property="og:type" content="website">
@@ -20,8 +20,8 @@
       root.classList.add('js');
       var saved = null;
       try { saved = localStorage.getItem('sbb-theme'); } catch (e) {}
-      // Dark is the default; only a visitor's own saved choice overrides it
-      root.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+      var theme = saved || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      root.setAttribute('data-theme', theme);
     })();
   </script>
 
